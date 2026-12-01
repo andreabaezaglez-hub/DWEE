@@ -5,8 +5,8 @@
     mayúsculas, minúsculas y espacios */
 
     let miFormulario = document.querySelector("#idForm");
-    let campo1 = document.querySelector("#idPalabra1");
-    let campo2 = document.querySelector("#idPalabra2");
+    let miInput1 = document.querySelector("#idPalabra1");
+    let miInput2 = document.querySelector("#idPalabra2");
 
     function comprobarAnagrama(texto1, texto2) {
 
@@ -21,19 +21,38 @@
 
 
 
-    campo2.addEventListener("blur", (evento) => {
-
-        evento.preventDefault();
+    miInput2.addEventListener("blur", (evento) => {
 
         let texto1 = miInput1.value;
         let texto2 = miInput2.value;
 
         if (comprobarAnagrama(texto1, texto2)) {
             alert("Los textos son anagramas.");
-            //miFormulario.submit();
         } else {
             alert("Los textos no son anagramas")
         };
+
+    });
+
+    miFormulario.addEventListener("submit", (evento) => {
+
+        let texto1 = miInput1.value.trim();
+        let texto2 = miInput2.value.trim();
+
+        if (texto1 === "" || texto2 === "") {
+            evento.preventDefault();
+            alert("Debes rellenar los dos campos.");
+        }
+
+        // Comprobamos si son anagramas
+        else if (!comprobarAnagrama(texto1, texto2)) {
+            evento.preventDefault();
+            alert("Los textos no son anagramas.");
+        }
+
+        else {
+            alert("Los textos son anagramas. Formulario enviado.");
+        }
 
     });
 }
