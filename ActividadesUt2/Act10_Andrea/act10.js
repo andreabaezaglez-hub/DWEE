@@ -27,11 +27,10 @@
 
     let miInput = document.createElement("input");
     miInput.setAttribute("type", "text");
-    miInput.setAttribute("id", "isDni");
+    miInput.setAttribute("id", "idDni");
     miInput.setAttribute("name", "nDni");
 
     let miInput2 = document.createElement("input");
-    miInput2.textContent = "Click para enviar";
     miInput2.setAttribute("type", "submit");
     miInput2.setAttribute("id", "idBtnEnviar");
     miInput2.setAttribute("value", "Click para enviar");
