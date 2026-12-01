@@ -4,6 +4,10 @@
     si uno de los campos es un anagrama del otro y enviarse solo si lo es. Se ignorarán
     mayúsculas, minúsculas y espacios */
 
+    let miFormulario = document.querySelector("#idForm");
+    let campo1 = document.querySelector("#idPalabra1");
+    let campo2 = document.querySelector("#idPalabra2");
+
     function comprobarAnagrama(texto1, texto2) {
 
         texto1 = texto1.toLowerCase().replaceAll(" ", "");
@@ -15,7 +19,9 @@
         return palabra1 === palabra2;
     }; 
 
-    miFormulario.addEventListener("submit", (evento) => {
+
+
+    campo2.addEventListener("blur", (evento) => {
 
         evento.preventDefault();
 
@@ -23,7 +29,8 @@
         let texto2 = miInput2.value;
 
         if (comprobarAnagrama(texto1, texto2)) {
-                miFormulario.submit();
+            alert("Los textos son anagramas.");
+            //miFormulario.submit();
         } else {
             alert("Los textos no son anagramas")
         };
