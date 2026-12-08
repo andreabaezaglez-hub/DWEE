@@ -1,0 +1,37 @@
+<!--
+Realiza un programa que cree 100 elementos “checkbox” con números aleatorios.
+Además, la página tendrá un botón “Marcar todos” y un botón “Desmarcar todos”,
+con su correspondiente funcionalidad.
+
+El label de los checks es un nº consecutivo desde el 0 en adelante, de 1 en 1.
+Los números aleatorios serán entre 100 y 200, que serán el value del check.
+
+Cuando haces click en un check, te debe escribir por consola lo siguiente:
+- checkXXX marcado
+- checkXXX desmarcado
+siendo XXX el value
+
+En total son 4 botones:
+- Marcar todos los checks.
+- Desmarcar todos los checks.
+- Ampliar el tamaño de los checks que tienen un value par
+- Restaurar el tamaño de los checks al tamaño original.
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div style="display: flex;">
+            <button onclick="marcarTodos()">Marcar todos</button>
+            <button onclick="desmarcarTodos()">Desmarcar todos</button>
+        </div>
+        <div style="display: flex;">
+            <button onclick="ampliarChecksPares()">Ampliar pares</button>
+            <button onclick="restaurarTamanoOriginal()">Restaurar tamaño</button>
+        </div>
+        <script src="Act03-DanielBrugues.js"></script>
+    </body>
+</html>

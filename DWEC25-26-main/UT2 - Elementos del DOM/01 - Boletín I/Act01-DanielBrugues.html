@@ -1,0 +1,23 @@
+<!--
+Realiza un programa que cuando se pulse un botón con el texto “Nuevo número”,
+añada un elemento con un número aleatorio a una lista desordenada (elemento UL).
+Además, crea otro botón que permita borrar los elementos de la lista, de uno en uno, 
+desde el último hasta el primero. Cada click elimina un elemento. Controlar posibles errores.
+El número aleatorio debe estar comprendido entre 1 y 100.
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <div style="display: flex;">
+            <button onclick="addNumber()">Añadir número</button>
+            <button onclick="removeNumber()" style="margin-left: 5px;">Eliminar número</button>
+        </div>
+        <ul id="listanums"></ul>
+        
+        <script src="Act01-DanielBrugues.js"></script>
+    </body>
+</html>

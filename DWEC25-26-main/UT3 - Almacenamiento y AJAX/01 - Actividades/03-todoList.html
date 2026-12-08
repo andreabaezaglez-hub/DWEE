@@ -1,0 +1,24 @@
+<!--
+Realiza una web del tipo TODO list donde puedas ir guardando tareas 
+y prioridad (alta, media y baja) y las vaya mostrando por orden de prioridad.
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h2>Listado de tareas:</h2>
+        <input type="text" id="textoTarea" required minlength="3" style="margin-top: 5px; margin-bottom: 15px;">
+        <option id="prioridadTarea">
+            <input type="radio" name="prioridad" value="alta">Prioridad alta<br>
+            <input type="radio" name="prioridad" value="media">Prioridad media<br>
+            <input type="radio" name="prioridad" value="baja">Prioridad baja
+        </option>
+        <button id="subirTarea" style="margin-top: 15px; margin-bottom: 15px;">Subir tarea</button>
+        <hr>
+
+        <script src="03-todoList.js"></script>
+    </body>
+</html>
