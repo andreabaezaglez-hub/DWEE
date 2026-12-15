@@ -85,7 +85,7 @@
 
             setTimeout(() => {
                 p.remove();
-            }, 4000);
+            }, 3000);
 
         }
 
@@ -118,7 +118,7 @@
 
         // validación de mensaje
 
-        if (!/^[a-zA-Z0-9_]+$/.test(mensaje)) {
+        if (!/^[a-zA-Z0-9_-? ]+$/.test(mensaje)) {
 
             mensajeError("mensaje");
             errorFormulario = true;

@@ -106,7 +106,7 @@
         };
     };
 
-    validarAficiones = () => {
+    let validarAficiones = () => {
         aficiones.forEach(elemento => {
             if (elemento.checked === true) {
                 numAficiones++;
